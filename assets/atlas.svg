@@ -1,17 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="288" viewBox="0 0 880 288" role="img" aria-labelledby="title">
-<title id="title">Atlas de projetos: educação, jogos e software web</title>
-<defs><pattern id="dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#4e5378" opacity=".42"/></pattern></defs>
-<rect x="1" y="1" width="878" height="286" rx="21" fill="#11182b" stroke="#636c90"/>
-<rect x="2" y="2" width="876" height="284" rx="20" fill="url(#dot)"/>
-<text x="34" y="43" font-family="monospace" font-size="17" letter-spacing="2" fill="#a6b2cc">LAB / ATLAS DE PROJETOS</text>
-<g fill="none" stroke-width="1.8">
-<path d="M440 111v22H164v28" stroke="#75e6d3"/>
-<path d="M440 111v50" stroke="#c6acff"/>
-<path d="M440 111v22h276v28" stroke="#ffd08b"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="350" viewBox="0 0 880 350" role="img" aria-labelledby="title desc">
+<title id="title">Project Atlas</title>
+<desc id="desc">Four circuit nodes group 11 public repositories: 2 learning tools, 4 games, 3 web systems and 2 engineering lab projects.</desc>
+<defs>
+  <linearGradient id="plate" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#111a30"/><stop offset="1" stop-color="#14263c"/></linearGradient>
+  <pattern id="dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#7b8db9" opacity=".26"/></pattern>
+</defs>
+<rect x="1" y="1" width="878" height="348" rx="22" fill="url(#plate)" stroke="#4d5f7e"/>
+<rect x="2" y="2" width="876" height="346" rx="21" fill="url(#dot)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="37" y="48" font-size="31" font-weight="700" fill="#f1f6ff">Project Atlas</text>
+  <text x="38" y="77" font-size="16" fill="#becbe3">From an idea to something you can try</text>
+  <text x="842" y="64" text-anchor="end" font-size="13" font-weight="bold" letter-spacing="1.5" fill="#b7cae2">11 REPOSITORIES</text>
 </g>
-<rect x="315" y="64" width="250" height="47" rx="23" fill="#202a44" stroke="#7483ab"/>
-<text x="440" y="94" text-anchor="middle" font-family="monospace" font-size="20" font-weight="bold" fill="#eef3ff">IDEIA → PROTÓTIPO</text>
-<g font-family="system-ui, sans-serif"><rect x="34" y="161" width="260" height="86" rx="12" fill="#1b2540" stroke="#75e6d3"/><circle cx="164" cy="161" r="4.5" fill="#75e6d3"/><text x="51" y="194" font-size="17" font-weight="bold" letter-spacing=".8" fill="#75e6d3">01  EDUCAÇÃO</text><text x="51" y="222" font-size="15" fill="#e0e7fa">Edu-Interact</text></g>
-<g font-family="system-ui, sans-serif"><rect x="310" y="161" width="260" height="86" rx="12" fill="#1b2540" stroke="#c6acff"/><circle cx="440" cy="161" r="4.5" fill="#c6acff"/><text x="327" y="194" font-size="17" font-weight="bold" letter-spacing=".8" fill="#c6acff">02  JOGOS</text><text x="327" y="222" font-size="15" fill="#e0e7fa">Mestre do Salão · Boros</text></g>
-<g font-family="system-ui, sans-serif"><rect x="586" y="161" width="260" height="86" rx="12" fill="#1b2540" stroke="#ffd08b"/><circle cx="716" cy="161" r="4.5" fill="#ffd08b"/><text x="603" y="194" font-size="17" font-weight="bold" letter-spacing=".8" fill="#ffd08b">03  SOFTWARE WEB</text><text x="603" y="222" font-size="15" fill="#e0e7fa">ContactList</text></g>
+<g fill="none" stroke-width="2" stroke-linecap="round">
+  <path d="M440 93v232" stroke="#7c91b8"/>
+  <path d="M440 148h-23M440 260h-23" stroke="#75e6d3"/>
+  <path d="M440 148h23M440 260h23" stroke="#c6acff"/>
+</g>
+<g fill="#94a8cd"><circle cx="440" cy="93" r="4"/><circle cx="440" cy="148" r="4"/><circle cx="440" cy="260" r="4"/><circle cx="440" cy="325" r="4"/></g>
+<g transform="translate(36 116)" font-family="Arial, Helvetica, sans-serif">
+  <rect width="380" height="88" rx="13" fill="#192640" stroke="#75e6d3" stroke-opacity=".75"/>
+  <text x="17" y="34" font-size="15" font-weight="bold" fill="#75e6d3">01</text>
+  <text x="50" y="34" font-size="21" font-weight="bold" fill="#edf4ff">Learning tools</text>
+  <text x="50" y="62" font-size="15" fill="#becbe3">Virtual labs and a Python quiz</text>
+  <text x="358" y="34" text-anchor="end" font-size="15" font-family="monospace" fill="#75e6d3">02</text>
+</g>
+<g transform="translate(464 116)" font-family="Arial, Helvetica, sans-serif">
+  <rect width="380" height="88" rx="13" fill="#192640" stroke="#c6acff" stroke-opacity=".75"/>
+  <text x="17" y="34" font-size="15" font-weight="bold" fill="#c6acff">02</text>
+  <text x="50" y="34" font-size="21" font-weight="bold" fill="#edf4ff">Games</text>
+  <text x="50" y="62" font-size="15" fill="#becbe3">Simulation, stories and pathfinding</text>
+  <text x="358" y="34" text-anchor="end" font-size="15" font-family="monospace" fill="#c6acff">04</text>
+</g>
+<g transform="translate(36 228)" font-family="Arial, Helvetica, sans-serif">
+  <rect width="380" height="88" rx="13" fill="#192640" stroke="#ffd08b" stroke-opacity=".75"/>
+  <text x="17" y="34" font-size="15" font-weight="bold" fill="#ffd08b">03</text>
+  <text x="50" y="34" font-size="21" font-weight="bold" fill="#edf4ff">Web systems</text>
+  <text x="50" y="62" font-size="15" fill="#becbe3">Spring Boot APIs and Angular</text>
+  <text x="358" y="34" text-anchor="end" font-size="15" font-family="monospace" fill="#ffd08b">03</text>
+</g>
+<g transform="translate(464 228)" font-family="Arial, Helvetica, sans-serif">
+  <rect width="380" height="88" rx="13" fill="#192640" stroke="#91caff" stroke-opacity=".75"/>
+  <text x="17" y="34" font-size="15" font-weight="bold" fill="#91caff">04</text>
+  <text x="50" y="34" font-size="21" font-weight="bold" fill="#edf4ff">Engineering lab</text>
+  <text x="50" y="62" font-size="15" fill="#becbe3">Android and early-stage work</text>
+  <text x="358" y="34" text-anchor="end" font-size="15" font-family="monospace" fill="#91caff">02</text>
+</g>
 </svg>
