@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="288" viewBox="0 0 880 288" role="img" aria-labelledby="title">
+<title id="title">Atlas de projetos: educação, jogos e software web</title>
+<defs><pattern id="dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#4e5378" opacity=".42"/></pattern></defs>
+<rect x="1" y="1" width="878" height="286" rx="21" fill="#11182b" stroke="#636c90"/>
+<rect x="2" y="2" width="876" height="284" rx="20" fill="url(#dot)"/>
+<text x="34" y="43" font-family="monospace" font-size="17" letter-spacing="2" fill="#a6b2cc">LAB / ATLAS DE PROJETOS</text>
+<g fill="none" stroke-width="1.8">
+<path d="M440 111v22H164v28" stroke="#75e6d3"/>
+<path d="M440 111v50" stroke="#c6acff"/>
+<path d="M440 111v22h276v28" stroke="#ffd08b"/>
+</g>
+<rect x="315" y="64" width="250" height="47" rx="23" fill="#202a44" stroke="#7483ab"/>
+<text x="440" y="94" text-anchor="middle" font-family="monospace" font-size="20" font-weight="bold" fill="#eef3ff">IDEIA → PROTÓTIPO</text>
+<g font-family="system-ui, sans-serif"><rect x="34" y="161" width="260" height="86" rx="12" fill="#1b2540" stroke="#75e6d3"/><circle cx="164" cy="161" r="4.5" fill="#75e6d3"/><text x="51" y="194" font-size="17" font-weight="bold" letter-spacing=".8" fill="#75e6d3">01  EDUCAÇÃO</text><text x="51" y="222" font-size="15" fill="#e0e7fa">Edu-Interact</text></g>
+<g font-family="system-ui, sans-serif"><rect x="310" y="161" width="260" height="86" rx="12" fill="#1b2540" stroke="#c6acff"/><circle cx="440" cy="161" r="4.5" fill="#c6acff"/><text x="327" y="194" font-size="17" font-weight="bold" letter-spacing=".8" fill="#c6acff">02  JOGOS</text><text x="327" y="222" font-size="15" fill="#e0e7fa">Mestre do Salão · Boros</text></g>
+<g font-family="system-ui, sans-serif"><rect x="586" y="161" width="260" height="86" rx="12" fill="#1b2540" stroke="#ffd08b"/><circle cx="716" cy="161" r="4.5" fill="#ffd08b"/><text x="603" y="194" font-size="17" font-weight="bold" letter-spacing=".8" fill="#ffd08b">03  SOFTWARE WEB</text><text x="603" y="222" font-size="15" fill="#e0e7fa">ContactList</text></g>
+</svg>
